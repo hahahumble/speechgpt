@@ -56,6 +56,9 @@ You can utilize this app to improve your language speaking skills or simply have
 ### Deploying with Vercel
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fhahahumble%2Fspeechgpt&env=VITE_OPENAI_API_KEY,VITE_OPENAI_HOST,VITE_AWS_REGION,VITE_AWS_ACCESS_KEY_ID,VITE_AWS_ACCESS_KEY,VITE_AZURE_REGION,VITE_AZURE_KEY&envDescription=If%20you%20do%20not%20want%20to%20provide%20a%20value%2C%20use%20REPLACE_WITH_YOUR_OWN.&project-name=speechgpt&repository-name=speechgpt)
 
+### Deploying with ZopDay
+[![Deploy to ZopDay](https://zop.dev/deploytozopday-inkhard.svg)](https://zop.dev/zopday/app/deploy?repo=https://github.com/hahahumble/speechgpt&name=speechgpt&port=8080&utm_source=github&utm_medium=one_click&utm_content=speechgpt)
+
 ###  Deploying with Docker
 1. Pull the Docker image:arm64.
 ```bash
